@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Das Plugin-Paket wird aus den Quellen gebaut (werkzeug/allep_bauen.py) und haengt am Release
+*.allep
+*.allep.tmp

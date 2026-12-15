@@ -1,0 +1,13 @@
+Allpy
+Required Notice: Copyright 2026 Malenya (https://github.com/Malenyaaa/allpy)
+
+Parametrische PythonParts für ALLPLAN 2027 aus dem Ingenieurbau.
+Ab Version 2.0.0 unter der PolyForm Noncommercial License 1.0.0 (siehe LICENSE):
+nicht kommerzielle Nutzung ist frei, jede kommerzielle Nutzung braucht die
+Erlaubnis des Autors. Version 1.0.0 wurde unter der Apache License 2.0
+veröffentlicht; für diese Version gilt sie weiter.
+
+Die Rechenregeln stammen aus dem Web-Werkzeug Gely (https://malenyaaa.github.io/gely/)
+desselben Autors; Gely wird für Allpy nicht gebraucht.
+Inoffiziell: nicht von der ALLPLAN GmbH und nicht mit ihr verbunden.
+ALLPLAN ist eine Marke der ALLPLAN GmbH.
