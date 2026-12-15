@@ -19,9 +19,8 @@ ihre Rechnung benutzt.
 
 ## Installieren
 
-Am einfachsten über das Plugin-Paket `Allpy-<Version>.allep`, rechts unter *Releases*. Das Paket ist neu; die Installation
-über die `.allep` ist in ALLPLAN noch nicht durchgespielt – geht etwas schief, hilft der Weg
-„Ohne Paket“ weiter unten.
+Am einfachsten über das Plugin-Paket `Allpy-<Version>.allep`, rechts unter *Releases*. Die Installation über die `.allep`
+ist in ALLPLAN 2027 geprüft; geht etwas schief, hilft der Weg „Ohne Paket“ weiter unten.
 
 1. **Alte Kopien entfernen**, sonst nimmt ALLPLAN womöglich die alte Fassung. Im eigenen
    **Usr**-Ordner und im **Std**-Ordner des Büros (Std hat Vorrang) die Ordner
