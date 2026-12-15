@@ -90,7 +90,7 @@ Mörtelbett, „Kappe wählen“ und die Prüfzeilen. Rückmeldungen dazu bitte 
 
 ## Woher die Regeln kommen
 
-Die PythonParts rechnen wie das Web-Werkzeug **Gely** (https://malenyaaa.github.io/gely/), aus
+Die PythonParts rechnen wie das Web-Werkzeug **Gely** (derzeit nicht öffentlich), aus
 dem ihre Regeln stammen: dieselben Typdaten, Vorgaben und Meldungen, Bauteil für Bauteil und
 Körper für Körper dagegen geprüft. Gely wird für Allpy nicht gebraucht; es ist nur der Ort, an dem
 die Regeln entstehen und wo es mehr Prüfungen gibt.
