@@ -109,5 +109,5 @@ weder die Statik noch die Prüfung der Planung. Jedes Maß vor der Verwendung pr
 
 ## Lizenz
 
-Ab 2.0.0 **PolyForm Noncommercial License 1.0.0**, siehe [LICENSE](LICENSE) und [NOTICE](NOTICE): nicht kommerzielle Nutzung (privat, Lernen, Forschung sowie gemeinnützige, Bildungs-, Forschungs- und Behördeneinrichtungen) ist frei; **kommerzielle Nutzung – auch in Firmen und Ingenieurbüros – nur mit Erlaubnis des Autors** (Anfrage über GitHub). Version 1.0.0 bleibt unter der Apache License 2.0. ALLPLAN ist eine Marke der
+**MIT-Lizenz**, siehe [LICENSE](LICENSE) und [NOTICE](NOTICE). ALLPLAN ist eine Marke der
 ALLPLAN GmbH; Allpy steht in keiner Verbindung zu ihr.
