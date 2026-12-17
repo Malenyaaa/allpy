@@ -9,13 +9,9 @@ der ALLPLAN GmbH und nicht mit ihr verbunden.
 | PythonPart | Stand | Im Paket | Inhalt |
 |---|---|---|---|
 | **Geländer** | 1.0 | ja | RiZ-ING Gel 3 bis Gel 7 und DB A-GEL 1 bis A-GEL 6 auf einer beliebigen Linie |
-| Lärmschutzwand | 0.x, Vorschau | noch nicht | Wand für Straße und Bahn auf einer Linie, mit Pfosten, Elementen, Sockel und Gründung |
-| Treppe | 0.x, Vorschau | noch nicht | Böschungstreppe, Treppe an einer LSW-Tür, Betontreppe, Bahnsteigtreppe, Leiter |
-| Kappe | 0.x, Vorschau | nur die Rechnung | Querschnitt einer Richtzeichnung (RiZ-ING Kap) längs einer Linie |
 
-Lärmschutzwand, Treppe und Kappe sind in Arbeit und kommen in einer späteren Version als eigene
-Werkzeuge dazu. Die Skripte der Kappe liegen schon bei, weil das Geländer mit „Kappe wählen“
-ihre Rechnung benutzt.
+Die Skripte unter `PythonPartsScripts\AllpyKappe` gehören zum Geländer: „Kappe wählen“ benutzt
+ihre Rechnung. Ein eigenes Werkzeug „Kappe“ ist das nicht.
 
 ## Installieren
 
